@@ -57,8 +57,8 @@ return ( <div className="relative">
               <Image src={"/" + language + ".png"} alt="Logo" width={24} height={24} />
             </div>
             <div>
-              <h2 className="text-sm font-medium text-white">Code Editor</h2>
-              <p className="text-xs text-gray-500">Write and execute your code</p>
+              <h2 className=" hidden md:block text-sm font-medium text-white">Code Editor</h2>
+              <p className="hidden md:block text-xs text-gray-500">Write and execute your code</p>
             </div>
           </div>
           <div className="flex items-center gap-3">
@@ -99,7 +99,7 @@ return ( <div className="relative">
                from-blue-500 to-blue-600 opacity-90 hover:opacity-100 transition-opacity"
             >
               <ShareIcon className="size-4 text-white" />
-              <span className="text-sm font-medium text-white ">Share</span>
+              <span className="hidden md:block text-sm font-medium text-white ">Share</span>
             </motion.button>
           </div>
         </div>
